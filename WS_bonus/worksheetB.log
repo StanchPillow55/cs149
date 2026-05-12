@@ -1,0 +1,16 @@
+ 1011  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+ 1012  brew tap riscv/riscv
+ 1013  brew install riscv-tools
+ 1014  PATH=$PATH:/usr/local/opt/riscv-gnu-toolchain/bin\n
+ 1015  brew install qemu
+ 1016  make qemu
+ 1017  nano Makefile
+ 1018  make qemu
+ 1019  make qemu
+ 1020  nano +244 user/usertests.c
+ 1021  make qemu
+ 1022  nano user/sleep.c
+ 1023  nano Makefile
+ 1024  make qemu
+ 1025  ./grade-lab util sleep
+ 1026  ./grade-lab-util sleep
