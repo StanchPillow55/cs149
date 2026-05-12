@@ -1,16 +1,16 @@
- 1011  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
- 1012  brew tap riscv/riscv
- 1013  brew install riscv-tools
- 1014  PATH=$PATH:/usr/local/opt/riscv-gnu-toolchain/bin\n
- 1015  brew install qemu
- 1016  make qemu
- 1017  nano Makefile
- 1018  make qemu
- 1019  make qemu
- 1020  nano +244 user/usertests.c
- 1021  make qemu
- 1022  nano user/sleep.c
- 1023  nano Makefile
- 1024  make qemu
- 1025  ./grade-lab util sleep
- 1026  ./grade-lab-util sleep
+ 1027  history > worksheetB.log
+ 1028  head worksheetB.log
+ 1029  cp ~/xv6-labs-2023/user/sleep.c ~/cs149/WS_bonus/\n
+ 1030  cp ~/xv6-labs-2023/worksheetB.log ~/cs149/WS_bonus/
+ 1031  cp ~/xv6-labs-2023/Makefile ~/cs149/WS_bonus/
+ 1032  cd ~/cs149
+ 1033  git add WS_bonus
+ 1034  git commit -m "initial commit"
+ 1035  git push
+ 1036  history > worksheetB.log
+ 1037  cp ~/xv6-labs-2023/worksheetB.log ~/cs149/WS_bonus/
+ 1038  cd ~/cs149\ngit add WS_bonus\ngit commit -m "Adding sleep solution and log"\ngit push
+ 1039  git status
+ 1040  git add WS_bonus
+ 1041  git commit -m "Regenerated worksheetB.log"
+ 1042  cd ~/cs149/WS_bonus
